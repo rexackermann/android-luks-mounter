@@ -1,6 +1,6 @@
 {
-  "version": "v1.5.89",
-  "versionCode": 1589,
-  "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.89/android-luks-mounter-v1.5.89.zip",
+  "version": "v1.5.90",
+  "versionCode": 1590,
+  "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.90/android-luks-mounter-v1.5.90.zip",
   "changelog": "https://raw.githubusercontent.com/rexackermann/android-luks-mounter/main/changelog.md"
 }
